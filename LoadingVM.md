@@ -1,4 +1,4 @@
-# Loading data to VM #
+# Loading Virtual Machine #
 
 The ```expVIP``` Virtual Machine (VM) allows you to analyse your own RNA-Seq expression experiments locally.  
 
@@ -10,12 +10,19 @@ The virtual machine requires:
 * [VirtualBox](https://www.virtualbox.org), version 5 or newer.
 * 6GB of RAM
 * A 64-bit operating system running on an x86_64 architecture. (Intel, AMD)
-# 10GB of free space. 
+* 10GB of free space. 
 
 
 ## Loading the virtual machine ##
 
-TODO: Document when we clone the image before loading the data. 
+Download the ```ova``` virtual machine and double click it. Virtual Box will open it. Accept the default options. 
+
+If The virtual machine is not loaded, go to the menu ```File``` and click ```Import applience```. Open the ```.ova``` you want to use 
+
+
+Availabe VMs:
+* ```expVIP.ova``` expVIP is installed with an empty database. This VM requires to setup your own samples. 
+ 
 
 ## Setup shared folders ##
 
@@ -28,7 +35,7 @@ To load your custom experiments, you have setup a shared folder with your sample
 
 1. On the Oracle VM VirtualBox Manager select expVIP and click on the settings button
 ![alt text](images/Shared_Folder01.png "")
-1. Click in ```Shered folders```
+1. Click in ```Shared folders```
 ![alt text](images/Shared_Folder02.png "")
 1. Add a new folder 
 ![alt text](images/Shared_Folder03.png "")
@@ -44,12 +51,18 @@ To load your custom experiments, you have setup a shared folder with your sample
 
 
 ## Starting the virtual machine ##
-Select exp
-
+Select ```expVIP``` from the VM list and press start. 
+![alt text](images/StartVM01.png "")
 
 ## Loading the custom metadata ##
 
+
+
 ##Starting the expVIP web server ##
+
+
+## NOTES ##
+[Kallisto](http://pachterlab.github.io/kallisto/about.html) is included in the virtual for convinence. It is free for non-commercial use, but it requires a license for commercial use. The distribution of Kallisto, with the corresponding license is included in ```~/software/``` in the VM.  
 
 
 
