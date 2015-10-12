@@ -33,10 +33,10 @@ Age	13	4 dpa	4dpa
 High level age	1	seedling	see
 High level age	2	vegetative	veg
 High level age	3	reproductive	repr
-High level stress/disease	1	none	none
-High level stress/disease	2	disease	dis
-High level stress/disease	3	abiotic	abio
-High level stress/disease	4	transgenic	trans
+High level stress-disease	1	none	none
+High level stress-disease	2	disease	dis
+High level stress-disease	3	abiotic	abio
+High level stress-disease	4	transgenic	trans
 High level tissue	1	spike	spike
 High level tissue	2	grain	grain
 
@@ -76,7 +76,7 @@ The second step is to load the experiment meta data. Currently, a tab separated 
 * **Variety** 
 * **Tissue**
 * **Age**
-* **Stress/disease**
+* **Stress-disease**
 * **Manuscript** The DOI of the study.
 * **Group\_for\_averaging** A default grouping currently not displayed usued)
 * **Group\_number\_for\_averaging** A default name for the group (currently not displayed usued)
@@ -85,9 +85,9 @@ The second step is to load the experiment meta data. Currently, a tab separated 
 * **High level variety** A higher level grouping to get summarized data of the factors. 
 * **High level tissue**
 * **High level age**
-* **High level stress/disease**
+* **High level stress-disease**
 
-```Variety```, ```Tissue```, ```Age```, ```Stress/disease```, and their correspinding ```High level``` factors must be exactly the same as in the column ```name``` from the file of factors. 
+```Variety```, ```Tissue```, ```Age```, ```Stress-disease```, and their correspinding ```High level``` factors must be exactly the same as in the column ```name``` from the file of factors. 
 
 
 If ```Mapped reads``` and ```Total reads``` are missing, you need to run the ```Kallisto``` mapping from the ```rake``` task. 

@@ -54,12 +54,6 @@ To load your custom experiments, you have setup a shared folder with your sample
 Select ```expVIP``` from the VM list and press start. 
 ![alt text](images/StartVM01.png "")
 
-## Loading the custom metadata ##
-
-
-
-##Starting the expVIP web server ##
-
 
 ## NOTES ##
 [Kallisto](http://pachterlab.github.io/kallisto/about.html) is included in the virtual for convinence. It is free for non-commercial use, but it requires a license for commercial use. The distribution of Kallisto, with the corresponding license is included in ```~/software/``` in the VM.  

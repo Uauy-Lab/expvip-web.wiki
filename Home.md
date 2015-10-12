@@ -3,7 +3,7 @@ This wiki contains tutorials on how to setup the database and run it locally.
 
 1. [Loading Virtual Machine](LoadingVM). Instructions on how to setup Virtual Box to run expVIP
 1. [Loading Metadata](LoadingMetadata). Detailed scripts in the virtual machine to prepare expVIP for your samples. 
-1. 
+1. [Loading data](LoadingData). Description on how to prepare and load the data to expVIP. 
 
 
 
