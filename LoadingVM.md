@@ -13,6 +13,16 @@ The virtual machine requires:
 * 10GB of free space. 
 
 
+## Default data ##
+The default values loaded in the virtual machine are available in this [link](https://www.dropbox.com/sh/n15tpsqj92wfn8u/AABivEEUj4sRd9tG830WnSi4a?dl=0)
+
+You can get a virtual machin with expVIP installed with either the data preloaded or an empty database for your analysis [here](https://www.dropbox.com/sh/73i7ulj1hk6gdpd/AAARGuJDN0MnaZ7iLmMzSSp9a?dl=0)
+
+### Available VMs ###
+1. **expVIPNoData.ova** This VM is ready to use, but it has no data on it. You can load a custom meta data. 
+1. **expVIPWheatMetadata.ova** This VM contains the wheat metadata, for the initial set of studies. You can add your own study here and export it for DESeq2 or Sleuth
+1. **expVIPwithWheatData.ova** This has all the data loaded in the [website](http://www.wheat-expression.com). You can add your own data and compare it with the values of public available experiments. 
+
 ## Loading the virtual machine ##
 
 Download the ```ova``` virtual machine and double click it. Virtual Box will open it. Accept the default options. 
