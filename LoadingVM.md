@@ -38,13 +38,15 @@ Availabe VMs:
 
 To load your custom RNA-seq experiments, you have to setup a shared folder with your input files. This shared folder will contain the data and information required by the VM to implement expVIP. This shared folder should include:   
 
-1. RNA-seq samples: as ```fastq``` or ```fq.gz``` files.  
-1. Transcriptome reference: currently only the cdna fasta file from ensembl is supported.
-1. Metadata: this includes two files:
+1. RNA-seq reads: as ```fastq``` or ```fq.gz``` files.
+1. Transcriptome reference: currently only the cdna fasta file from ensembl is supported. 
+1. Metadata: this includes two separate files; one factor file and one metadata file ([explained here] (https://github.com/homonecloco/expvip-web/wiki/LoadingMetadata)).  
 
+Some important information:
 
-* The shared folder must contain one sub-folder per each experiment. 
-* Each experiment folder must be named with the same accession number that you use in your metadata.  (See bellow)
+* The shared folder must contain one sub-folder per each set of RNA-seq reads. So for example if you wish to analyse data from three samples, you will need three sub-folders (one each with the individual sample RNA-seq reads)
+* Each RNA-seq sub-folder must be named with the same accession number that you use in your metadata (see [here] (https://github.com/homonecloco/expvip-web/wiki/LoadingMetadata)).  
+
 
 
 1. On the Oracle VM VirtualBox Manager select expVIP and click on the settings button
