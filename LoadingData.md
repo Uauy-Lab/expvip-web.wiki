@@ -1,6 +1,9 @@
 #Data loading#
 
-Once the database has been created, expVIP currently supports two methods to load the data: 1. Load de precomputed values on files of certain type, or 2. Run kallisto and load the data directly. 
+Once the database has been created, expVIP currently supports two methods to load expression data onto the database: 
+
+1. Load the precomputed expression onto the database, or 
+1. Run kallisto to generate the expression data. These are then loaded directly onto the database. 
 
 ## Single big table ##
 
