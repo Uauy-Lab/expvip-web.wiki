@@ -71,7 +71,7 @@ Select ```expVIP``` from the VM list and press start.
 
 
 ## NOTES ##
-[Kallisto](http://pachterlab.github.io/kallisto/about.html) is included in the virtual for convinence. It is free for non-commercial use, but it requires a license for commercial use. The distribution of Kallisto, with the corresponding license is included in ```~/software/``` in the VM.  
+[kallisto](http://pachterlab.github.io/kallisto/about.html) is included as part of the virtual machine and is free for non-commercial use. However, it requires a license for commercial use. The distribution of kallisto, with the corresponding license is included in ```~/software/``` in the VM.  
 
 
 
