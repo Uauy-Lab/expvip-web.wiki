@@ -71,7 +71,7 @@ The second step is to load the experiment metadata. Currently, a tab separated f
 * **secondary\_study\_accession**: The accession number for experiments carried as part of a single study. This is usually the high level BioProject or SRA number. 
 * **run\_accession**: The accession of the individual run. 
 * **scientific\_name**: of the species. 
-* **experiment\_title**: A description for the individual run.
+* **experiment\_title**: A description for the individual RNA-seq sample.
 * **study\_title**: A description of the general study.
 * **Variety** 
 * **Tissue**
@@ -87,7 +87,9 @@ The second step is to load the experiment metadata. Currently, a tab separated f
 * **High level age**
 * **High level stress-disease**
 
-###Important points ### 
+### Important points ###
+
+
 * ```Variety```, ```Tissue```, ```Age```, ```Stress-disease```, and their corresponding ```High level``` factors must be exactly the same as in the columns ```factor``` and ```name``` from the ```factor file``` (see above). 
 * The graphical interface will group samples based on these factors. Therefore these can be defined based on the user needs. For example the factor ```High level tissue``` will include tissue types such as ```grain```, ```roots```, ```spike``` and ```leaves/shoots```. Within each of these tissue types, a more detailed description can be included under the ```Tissue``` heading. For example: ```starchy endosperm```, ```seed coat```, ```transfer cells```, etc. RNA-seq samples which share factor names in common will be displayed as groups in the visual interface.
 * If ```Mapped reads``` and ```Total reads``` are missing, you need to run ```kallisto``` mapping from the ```rake``` task. 
@@ -120,7 +122,7 @@ Before loading the actual expression, it is necesary to load the gene models. Cu
 * **transcript** 
 * **description** a free text, in quotes. Any other field with quotes may fail in the load. 
 
-Besides the fasta file, it is necesary to give a name to the gene set. Dor this tutorial, the ```gene_set``` will be ```IWGSC2.26```
+Besides the fasta file, it is necesary to give a name to the gene set. For this tutorial, the ```gene_set``` will be ```IWGSC2.26```
 	
 ### Example fasta file ###
 
