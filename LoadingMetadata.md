@@ -2,8 +2,8 @@
 
 This tutorial covers the shell scripts that can be used to load the metadata with the graphical interface, with screenshots, and the rake task, to be run in the command line, if you are more comfortable in the terminal. The assumption is that expVIP is located in ```~/expvip-web/```
 
-##Loading factors ##
-The first thing to do is to setup the available factors. The factor file is a text file, where each field is separated by tabs. A header is necesary on each column. The headers are the following:
+##Loading ```factor file``` ##
+The first thing to do is to setup the available factors. The ```factor file``` is a text file, where each field is separated by tabs. A header is necesary on each column. The headers are the following:
 
 * **factor**: The name of the factor to group. These must match those used in the metadata file (see below).
 * **order**: Default display order in the graphical interface.
@@ -13,7 +13,7 @@ The first thing to do is to setup the available factors. The factor file is a te
 
 
 
-###Factor file example:###
+###```factor file``` example:###
 
 ```
 factor	order	name	short
@@ -87,8 +87,8 @@ The second step is to load the experiment metadata. Currently, a tab separated f
 * **High level age**
 * **High level stress-disease**
 
-###Important points### 
-* ```Variety```, ```Tissue```, ```Age```, ```Stress-disease```, and their corresponding ```High level``` factors must be exactly the same as in the column ```name``` from the file of factors. 
+###Important points ### 
+* ```Variety```, ```Tissue```, ```Age```, ```Stress-disease```, and their corresponding ```High level``` factors must be exactly the same as in the columns ```factor``` and ```name``` from the ```factor file``` (see above). 
 * The graphical interface will group samples based on these factors. Therefore these can be defined based on the user needs. For example the factor ```High level tissue``` will include tissue types such as ```grain```, ```roots```, ```spike``` and ```leaves/shoots```. Within each of these tissue types, a more detailed description can be included under the ```Tissue``` heading. For example: ```starchy endosperm```, ```seed coat```, ```transfer cells```, etc. RNA-seq samples which share factor names in common will be displayed as groups in the visual interface.
 * If ```Mapped reads``` and ```Total reads``` are missing, you need to run ```kallisto``` mapping from the ```rake``` task. 
 
