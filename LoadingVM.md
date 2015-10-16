@@ -19,8 +19,8 @@ The default values loaded in the virtual machine are available in this [link](ht
 You can get a virtual machine with expVIP installed with either the wheat data preloaded or an empty database for your analysis [here](https://www.dropbox.com/sh/73i7ulj1hk6gdpd/AAARGuJDN0MnaZ7iLmMzSSp9a?dl=0).
 
 ### Available VMs ###
-1. **expVIPNoData.ova** This VM is ready to use, but it has no data on it. You can load a custom meta data. 
-1. **expVIPwithWheatData.ova** This has all the data loaded in [www.wheat-expression.com](http://www.wheat-expression.com). You can add your own data and compare it with the values of public available experiments. 
+1. **expVIPNoData.ova** This VM is ready to use, but it has no data on it. You can load a custom set of RNA-seq reads, transcriptome reference and metadata. 
+1. **expVIPwithWheatData.ova** This has all the data loaded from [www.wheat-expression.com](http://www.wheat-expression.com). You can add your own data and compare it with the values of publicly available experiments. 
 
 
 ## Setup shared folders ##
@@ -34,7 +34,8 @@ To load your custom RNA-seq experiments, you have to setup a shared folder with 
 Some important information:
 
 * The shared folder must contain one sub-folder per each set of RNA-seq reads. So for example if you wish to analyse data from three samples, you will need three sub-folders (one each with the individual sample RNA-seq reads)
-* Each RNA-seq sub-folder must be named with the same accession number that you use in your metadata (see [here] (https://github.com/homonecloco/expvip-web/wiki/LoadingMetadata)).  
+* Each RNA-seq sub-folder must be named with the same accession number that you use in your metadata (see [here] (https://github.com/homonecloco/expvip-web/wiki/LoadingMetadata)).
+* If you wish to add your own wheat data to that previously provided in www.wheat-expression.com you will need to include sub-folders with your RNA-seq reads and then modify the metadata files: `default_metadata.txt` and `FactorOrder.tsv` which are provided in the expVIPwithWheatData.ova or can be downloaded [here](https://www.dropbox.com/sh/n15tpsqj92wfn8u/AABivEEUj4sRd9tG830WnSi4a?dl=0). Additional factors and metadata can be added at the end of these files following similar nomenclature as that already present. 
 
 
 ## Loading the virtual machine ##
