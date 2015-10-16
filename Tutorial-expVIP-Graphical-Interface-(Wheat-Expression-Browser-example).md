@@ -1,3 +1,6 @@
+
+This tutorial is based on the [```Wheat Expression Browser```](http://www.wheat-expression.com/). However, the principles are the same for any transcriptome study which is powered by the expVIP graphical interface. 
+
 #**Home Page** #
 
 The home page allows the user to insert a gene name to search and to define which studies are to be included in the visualisation interface. By default all studies are selected, but users can select/deselect a study by simply clicking on the specific button.
