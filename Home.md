@@ -6,6 +6,6 @@ This wiki contains tutorials on how to setup the database and run it locally.
 1. [Loading data](LoadingData). Description on how to prepare and load the data to expVIP. 
 1. [Running Kallisto](RunKallisto). Instructions on how to run Kallisto and load the results in the database in a single step
 1. [Exporting Data](ExportData). How to extract data from expVIP database.
-1. [Graphical Interface Tutorial](https://github.com/homonecloco/expvip-web/wiki/Tutorial-expVIP-Graphical-Interface-(Wheat-Expression-Browser-example)). How to get the most of the graphical interface, exemplified with the [Wheat Genome Browser](http://www.wheat-expression.com/).
+1. [Graphical Interface Tutorial](https://github.com/homonecloco/expvip-web/wiki/Tutorial-expVIP-Graphical-Interface-(Wheat-Expression-Browser-example)). How to get the most of the expVIP graphical interface, exemplified with the [Wheat Genome Browser](http://www.wheat-expression.com/).
  
 
