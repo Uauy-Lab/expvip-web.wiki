@@ -22,17 +22,6 @@ You can get a virtual machine with expVIP installed with either the wheat data p
 1. **expVIPNoData.ova** This VM is ready to use, but it has no data on it. You can load a custom meta data. 
 1. **expVIPwithWheatData.ova** This has all the data loaded in [www.wheat-expression.com](http://www.wheat-expression.com). You can add your own data and compare it with the values of public available experiments. 
 
-## Loading the virtual machine ##
-
-Download the ```ova``` virtual machine and double click it. Virtual Box will open it. Accept the default options. 
-
-If The virtual machine is not loaded, go to the menu ```File``` and click ```Import appliance```. Open the ```.ova``` you want to use 
-
-
-Availabe VMs:
-* ```expVIP.ova``` expVIP is installed with an empty database. This VM requires to setup your own samples. 
-* ```expVIPwithWheatData.ova``` expVIP is installed with the wheat expression data, transcriptome reference and metadata. This VM allows the inclusion of additional samples to integrate with the previously analysed wheat data. 
- 
 
 ## Setup shared folders ##
 
@@ -46,6 +35,19 @@ Some important information:
 
 * The shared folder must contain one sub-folder per each set of RNA-seq reads. So for example if you wish to analyse data from three samples, you will need three sub-folders (one each with the individual sample RNA-seq reads)
 * Each RNA-seq sub-folder must be named with the same accession number that you use in your metadata (see [here] (https://github.com/homonecloco/expvip-web/wiki/LoadingMetadata)).  
+
+
+## Loading the virtual machine ##
+
+Download the ```ova``` virtual machine and double click it. Virtual Box will open it. Accept the default options. 
+
+If The virtual machine is not loaded, go to the menu ```File``` and click ```Import appliance```. Open the ```.ova``` you want to use 
+
+
+Availabe VMs:
+* ```expVIP.ova``` expVIP is installed with an empty database. This VM requires to setup your own samples. 
+* ```expVIPwithWheatData.ova``` expVIP is installed with the wheat expression data, transcriptome reference and metadata. This VM allows the inclusion of additional samples to integrate with the previously analysed wheat data.  
+
 
 
 
