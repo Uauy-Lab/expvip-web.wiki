@@ -17,12 +17,13 @@ Once the gene expression loads the page includes several features. These are sho
 
 1. **```Search box```**: at any point you can type or copy a new gene name (based on Ensembl Plants nomenclature) and generate a new set of expression data.
 1. **```Compare box```**: you can type a second gene name and press the ```Compare``` button to generate two expression graphs drawn at the same scale.
-1. **```Menu options```**: this includes a series of links to different options: **```Home```**: return to ```home``` screen. 
-**```Studies```**: opens up a popup screen with a summary and short description of each study and a link to manuscript.
-**```Download```**: link to download all the wheat expression database including ```tpm``` and ```counts``` and associated metadata.
-**```Add your data```**: link to GitHub to download virtual machine.
-**```Tutorials```**: link to Wheat Expression Browser Tutorial.
-**```Videos```**: link to Wheat Expression Browser Video Tutorial.
+1. **```Menu options```**: this includes a series of links to different options:  
+  * **```Home```**: return to ```home``` screen.
+  * **```Studies```**: opens up a popup screen with a summary and short description of each study and a link to manuscript.
+  * **```Download```**: link to download all the wheat expression database including ```tpm``` and ```counts``` and associated metadata.
+  * **```Add your data```**: link to GitHub to download virtual machine.
+  * **```Tutorials```**: link to Wheat Expression Browser Tutorial.
+  * **```Videos```**: link to Wheat Expression Browser Video Tutorial.
 
 1. **```Gene```**: shows the gene which is currently being displayed with link to Ensembl Plants gene page.
 1. **```Expression unit```**: allows user to select the expression unit used to visualise the expression data. This can be either “transcript per million (```tpm```)” or “estimated counts (```counts```)”. We have not provided RPKM given the inconsistencies generated across samples when using this measure. A detailed discussion can be found in [Wagner _et al_](http://www.ncbi.nlm.nih.gov/pubmed/22872506) (2012). It is important to mention that ```tpm``` is preferred over RPKM since it allows an easier comparison for abundances between samples. However it is important to stress that while ```tpm``` serves as a relative measure to compare genes across experiments, a proper normalisation and statistical analysis with differential gene expression programs must be performed. ```expVIP``` generates outputs which allow easy implementation of ```sleuth```, ```DESeq``` and ```EdgeR```.
