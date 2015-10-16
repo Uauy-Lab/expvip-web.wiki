@@ -30,7 +30,7 @@ For the case of wheat in which we have already generated the kallisto mapping of
 If the accession numbers are not the same as in the metadata the process will fail. 
 
 ### Rake Task ###
-In order to load the data, the task ```load_data:values``` is provided. For exaple, to load the TPMs, the following command is used. 
+In order to load the data, the task ```load_data:values``` is provided. For example, to load the tpm, the following command is used. 
 
 ```sh
 rake "load_data:values[First run,IWGSC2.26,tpm,edited_final_output_tpm.txt]"
