@@ -5,10 +5,10 @@ This tutorial covers the shell scripts that can be used to load the metadata wit
 ##Loading factors ##
 The first thing to do is to setup the available factors. The factor file is a text file, where each field is separated by tabs. A header is necesary on each column. The headers are the following:
 
-* **factor** The name of the factor to group
-* **order** Default display order
-* **name** The long name of the grouped factor
-* **short** Short name of the grouped factor.
+* **factor**: The name of the factor to group. These must match those used in the metadata file (see below).
+* **order**: Default display order in the graphical interface.
+* **name**: The long name of the grouped factor. These must match those used in the metadata file (see below). 
+* **short**: Short name of the grouped factor. This is used in the graphical interface when many factors are displayed.
 
 
 
@@ -39,7 +39,7 @@ High level stress-disease	3	abiotic	abio
 High level stress-disease	4	transgenic	trans
 High level tissue	1	spike	spike
 High level tissue	2	grain	grain
-
+...
 ```
 
 ### Wizard to load factors ###
@@ -48,7 +48,7 @@ High level tissue	2	grain	grain
 ![alt text](images/LoadFactors01.png "")
 1. When  prompted, run execute in terminal 
 ![alt text](images/LoadFactors02.png "")
-1. By default, the script goes to ```/media```, which is the folder containing the ```shared folders``` that wehere setup in the [LoadingVM](LoadingVM) step. 
+1. By default, the script goes to ```/media```, which is the folder containing the ```shared folders``` that we have setup in the [LoadingVM](LoadingVM) step. 
 ![alt text](images/LoadFactors03.png "")
 1. If the factors are loaded correctly, a pop up window will notify about it
 ![alt text](images/LoadFactors04.png "")
@@ -66,31 +66,32 @@ rake load_data:factor[FILE_WITH_FACTORS];
 ## Loading metadata ##
 
 
-The second step is to load the experiment meta data. Currently, a tab separated file is the input and it **must** contain the following columns with the header named exactly as stated:
+The second step is to load the experiment metadata. Currently, a tab separated file is the input and it **must** contain the following columns with the header named exactly as stated:
 
-* **secondary\_study\_accession**. The accession number for experiments carried as part of a single study. 
-* **run\_accession**. The accession of the individual run. 
-* **scientific\_name** Of the species. 
-* **experiment\_title** A description for the individual run
-* **study\_title** A description of the study
+* **secondary\_study\_accession**: The accession number for experiments carried as part of a single study. This is usually the high level BioProject or SRA number. 
+* **run\_accession**: The accession of the individual run. 
+* **scientific\_name**: of the species. 
+* **experiment\_title**: A description for the individual run.
+* **study\_title**: A description of the general study.
 * **Variety** 
 * **Tissue**
 * **Age**
 * **Stress-disease**
-* **Manuscript** The DOI of the study.
-* **Group\_for\_averaging** A default grouping currently not displayed usued)
-* **Group\_number\_for\_averaging** A default name for the group (currently not displayed usued)
-* **Total reads**	(optional)
-* **Mapped reads**  (optional)
-* **High level variety** A higher level grouping to get summarized data of the factors. 
+* **Manuscript**: The DOI of the study.
+* **Group\_for\_averaging** A default grouping (currently not displayed/used)
+* **Group\_number\_for\_averaging**: A default name for the group (currently not displayed/used)
+* **Total reads**: (optional)
+* **Mapped reads**: (optional)
+* **High level variety**: A higher level grouping to get summarized data of the factors. 
 * **High level tissue**
 * **High level age**
 * **High level stress-disease**
 
-```Variety```, ```Tissue```, ```Age```, ```Stress-disease```, and their correspinding ```High level``` factors must be exactly the same as in the column ```name``` from the file of factors. 
+###Important points### 
+* ```Variety```, ```Tissue```, ```Age```, ```Stress-disease```, and their corresponding ```High level``` factors must be exactly the same as in the column ```name``` from the file of factors. 
+* The graphical interface will group samples based on these factors. Therefore these can be defined based on the user needs. For example the factor ```High level tissue``` will include tissue types such as ```grain```, ```roots```, ```spike``` and ```leaves/shoots```. Within each of these tissue types, a more detailed description can be included under the ```Tissue``` heading. For example: ```starchy endosperm```, ```seed coat```, ```transfer cells```, etc. RNA-seq samples which share factor names in common will be displayed as groups in the visual interface.
+* If ```Mapped reads``` and ```Total reads``` are missing, you need to run ```kallisto``` mapping from the ```rake``` task. 
 
-
-If ```Mapped reads``` and ```Total reads``` are missing, you need to run the ```Kallisto``` mapping from the ```rake``` task. 
 
 ### Using the graphical interface ###
 
