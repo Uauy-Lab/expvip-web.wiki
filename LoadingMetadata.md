@@ -114,15 +114,15 @@ rake load_data:metadata[FILE_WITH_THE_METADATA]
 ```
 
 ## Loading the gene sets ##
-Before loading the actual expression, it is necesary to load the gene models. Currently, only the fasta file with the cdna from ensembl is supported. The fasta header should contain the following fields, besides the gene name (first string in the header).
+Before loading the actual expression data or running kallisto, it is necessary to load the gene models. Currently, only the fasta file with the cdna from ensembl is supported. The fasta header should contain the following fields, besides the gene name (first string in the header).
 
 * **cdna**
-* **chromosome** or **scaffold** are converted to possition
+* **chromosome** or **scaffold** are converted to position
 * **gene** 
 * **transcript** 
 * **description** a free text, in quotes. Any other field with quotes may fail in the load. 
 
-Besides the fasta file, it is necesary to give a name to the gene set. For this tutorial, the ```gene_set``` will be ```IWGSC2.26```
+Besides the fasta file, it is necessary to give a name to the gene set. For this tutorial, the ```gene_set``` will be ```IWGSC2.26```
 	
 ### Example fasta file ###
 
@@ -146,9 +146,9 @@ TACGCGCTCCGGGGCTAGGAGCACTCGTTGCCGGCTGCCTCGTGCTCGGAATGGCGGATG
 ![alt text](images/LoadGeneSet02.png "")
 1. Here you can name the gene set. 
 ![alt text](images/LoadGeneSet03.png "")
-1. And select the reference file. 
+1. And select the reference file. This may take a few minutes to load.
 ![alt text](images/LoadGeneSet04.png "")
-1. Succesfully loaded genes
+1. Successfully loaded genes
 ![alt text](images/LoadGeneSet05.png "")
 
 
@@ -158,7 +158,7 @@ rake load_data:ensembl_genes[IWGSC2.26,/Triticum_aestivum.IWGSC2.26.cdna.all.fa]
 ```
 
 ##Loading the homoeologues ##
-In order to show the homoeologues, a file with the homoeologies must bue loaded. The file is tab separated with the following format:
+In order to show the homoeologues, a file with the homoeologies must be loaded. The file is tab separated with the following format:
 
 ```
 Gene	A	B	D	Group	Genome
@@ -166,11 +166,12 @@ Traes_5BS_0AFC3F795		Traes_5BS_0AFC3F795	Traes_5DS_C204EBAA9	5	B
 Traes_5DS_C204EBAA9		Traes_5BS_0AFC3F795	Traes_5DS_C204EBAA9	5	D
 Traes_7DL_82360D4EE1			Traes_7DL_82360D4EE1	7	D
 Traes_2AL_1368BE0AD	Traes_2AL_1368BE0AD	Traes_2BL_CD459994C1		2	A
+...
 ```
 
 Note that the gene names are not the same as the transcript names, they correspond to the gene name. 
 
-### Generating the file with the homoeologues from compara ###
+### Generating the file with the homoeologues from Ensembl compara ###
 
 The file can be genrated with ensembl compara, using the following query:
 
@@ -187,7 +188,7 @@ INNER JOIN method_link_species_set USING (method_link_species_set_id)
 INNER JOIN gene_member USING (gene_member_id)
 WHERE method_link_species_set.name="T.aes homoeologues";
 ```
-Then, to fomrat the result of the query (saved as ```compara_homology.txt```), you can use the provided script
+Then, to format the result of the query (saved as ```compara_homology.txt```), you can use the provided script
 
 ```sh
 ruby bin/homologyTable.rb compara_homolgy.txt homology.txt homology_counts.txt
@@ -206,7 +207,7 @@ At this point, the homoloeologues are called A,B and D. This is going to change 
 ![alt text](images/LoadHom03.png "")
 1. And select the homoeologues file. 
 ![alt text](images/LoadHom04.png "")
-1. Succesfully loaded. At the end of the log you can see which how many homologies where loaded
+1. Succesfully loaded. At the end of the log you can see which how many homologies where loaded.
 ![alt text](images/LoadHom05.png "")
 
 ### Rake task ###
@@ -215,5 +216,4 @@ At this point, the homoloeologues are called A,B and D. This is going to change 
 ```sh
 rake load_data:homology[IWGSC2.26,/homology.txt]
 ```
-
 
