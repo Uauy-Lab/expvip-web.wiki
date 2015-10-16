@@ -47,8 +47,6 @@ If The virtual machine is not loaded, go to the menu ```File``` and click ```Imp
 Availabe VMs:
 * ```expVIP.ova``` expVIP is installed with an empty database. This VM requires to setup your own samples. 
 * ```expVIPwithWheatData.ova``` expVIP is installed with the wheat expression data, transcriptome reference and metadata. This VM allows the inclusion of additional samples to integrate with the previously analysed wheat data.  
-  
-  
 
 1. On the Oracle VM VirtualBox Manager select expVIP and click on the settings button
 ![alt text](images/Shared_Folder01.png "")
