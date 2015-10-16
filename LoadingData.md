@@ -2,12 +2,15 @@
 
 Once the database has been created, expVIP currently supports two methods to load expression data onto the database: 
 
-1. Load the precomputed expression onto the database, or 
-1. Run kallisto to generate the expression data. These are then loaded directly onto the database. 
+1. Load the precomputed expression values into the database, or 
+1. Run kallisto to generate the expression data. These are then loaded directly into the database. 
 
 ## Single big table ##
 
 The fastest way to load the data to expVIP is to produce a table with all the values for each expression unit (tpm, counts). The table must contain a column ```target_id``` that has the gene name, as the first field in the fasta file used for the mapping. The rest of the columns most contain a header with the accession of the experiment. Each row represents a value. All the values in the table must be from the same time. 
+
+For the case of wheat in which we have already generated the kallisto mapping of 418 RNA-seq studies, the expression table can be downloaded directly from [here](https://www.dropbox.com/sh/n15tpsqj92wfn8u/AABivEEUj4sRd9tG830WnSi4a?dl=0).
+
 
 ### Loading from the script ###
 
