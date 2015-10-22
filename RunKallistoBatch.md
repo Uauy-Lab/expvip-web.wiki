@@ -23,7 +23,7 @@ Repeat this with all the samples.
 
 
 ```sh
-kallisto:runAndStorePaired[kallistoIndex,input_folder,metaExperimentName,geneSetName]
+kallisto:runAndStorePairedFolder[kallistoIndex,input_folder,metaExperimentName,geneSetName]
 ```
 
 Where ```metaExperimentName``` is the name of the group of alignments under the same conditions and ```geneSetName`` is the name of the reference. 
