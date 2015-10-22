@@ -1,6 +1,6 @@
 # Export data #
 
-The data loaded in ```expVIP``` can be exported to be run in DESeq2, sleuth, or any other software to do differential expression analysis.  
+The data loaded in ```expVIP``` can be exported to be run in DESeq2, or any other software to do differential expression analysis.  
 
 ## Wizard to export data ##
 
@@ -19,6 +19,11 @@ The data loaded in ```expVIP``` can be exported to be run in DESeq2, sleuth, or 
 ```sh
 rake "export:values[tpm,tpm.csv]"
 ```
+
+# Abundance files #
+To use Sleuth, the abundance files from the ```Kallisto``` runs can be grabed from the folder ```kallisto``` inside the folder with reads. 
+
+The abundance files for the runs in the VM and in [wheat-expression.com](http://www.wheat-expression.com) can be found in thie [here]( https://www.dropbox.com/sh/dap4eer67qfe9om/AADEyXZ393jY9czjAlArsemma?dl=0).
 
 
 ## Troublshooting ##
