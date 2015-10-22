@@ -1,4 +1,4 @@
-# Run Kallisto #
+# Run Kallisto on a single sample #
 expVIP can run ```Kallisto``` and load the ```tpm``` and ```counts``` to the database. The only requirement is to run ```kallisto index ``` on the transcriptome reference. 
 
 ## Graphical interface
@@ -10,14 +10,14 @@ expVIP can run ```Kallisto``` and load the ```tpm``` and ```counts``` to the dat
 ![alt text](images/RunKallisto03.png "")
 1. Get the name of the reference. This name must be the same used when loading the [metadata](LoadingMetadata) 
 ![alt text](images/RunKallisto04.png "")
-1. Select a folder with the reads. The reads must be paired reads. The folder name must be teh same as the ```accession``` used on the metadata. 
+1. Select a folder with the reads. The reads must be paired reads. The folder name must be the same as the ```accession``` used on the metadata. 
 ![alt text](images/RunKallisto05.png "")
 1. Select the kallisto index
 ![alt text](images/RunKallisto07.png "")
 1. Wait for Kallisto to run and load the data
 ![alt text](images/RunKallisto08.png "")
 
-Repeat this with all the samples. 
+You can reepeat this with all the samples or you can use the [batch load](RunKallistoBatch). 
 
 ## Rake task ##
 
