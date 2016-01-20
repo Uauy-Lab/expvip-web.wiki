@@ -12,6 +12,8 @@ Alternatively you can compare expression across multiple genes (up to 50) to gen
 All gene names are based on the transcriptome reference used for expVIP: for the case of the Wheat Expression Browser we used the IWGSC transcriptome available through [Ensembl Plants](http://plants.ensembl.org/Triticum_aestivum/Info/Annotation/#genebuild) release 26. 
 
 # **Visualisation interface**
+## **Single gene or two-gene comparison**
+
 Once the gene expression loads the page includes several features. These are shown below and explained point by point: 
 
 ![Figure 1: Overall description of features on Wheat Expression Browser](images/Figure1.png)
