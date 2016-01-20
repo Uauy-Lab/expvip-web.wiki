@@ -7,6 +7,8 @@ The home page allows the user to insert a gene name to search and to define whic
  
 You can also compare expression between two genes by introducing both gene names in the boxes and pressing the  ```Compare``` button. 
 
+Alternatively you can compare expression across multiple genes (up to 50) to generate a heatmap. You can add a list of genes separate by commas or one gene per line in the ```Multiple genes``` box.
+
 All gene names are based on the transcriptome reference used for expVIP: for the case of the Wheat Expression Browser we used the IWGSC transcriptome available through [Ensembl Plants](http://plants.ensembl.org/Triticum_aestivum/Info/Annotation/#genebuild) release 26. 
 
 # **Visualisation interface**
