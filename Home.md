@@ -1,5 +1,6 @@
 Welcome to the expvip-web wiki!
 This wiki contains tutorials on how to setup the database and run it locally. 
+
 **Updating the virtual machine** Before loading the metadata, double click on ```update_expvip.sh``` in the desktop to get the latest version of expVIP.  
 
 1. [Loading Virtual Machine](LoadingVM). Instructions on how to setup Virtual Box to run expVIP
