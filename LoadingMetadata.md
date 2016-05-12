@@ -78,8 +78,8 @@ The second step is to load the experiment metadata. Currently, a tab separated f
 * **Age**
 * **Stress-disease**
 * **Manuscript**: The DOI of the study.
-* **Group\_for\_averaging** A default grouping (currently not displayed/used)
-* **Group\_number\_for\_averaging**: A default name for the group (currently not displayed/used)
+* **Group\_for\_averaging** A description of the experiment. This must be the same all the replicates in the same study. 
+* **Group\_number\_for\_averaging**: A short name for replicated experiments.  
 * **Total reads**: (optional)
 * **Mapped reads**: (optional)
 * **High level variety**: A higher level grouping to get summarized data of the factors. 
