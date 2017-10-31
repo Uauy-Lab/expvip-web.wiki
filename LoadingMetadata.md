@@ -2,7 +2,7 @@
 
 This tutorial covers the shell scripts that can be used to load the metadata with the graphical interface, with screenshots, and the rake task, to be run in the command line, if you are more comfortable in the terminal. The assumption is that expVIP is located in ```~/expvip-web/```
 
-##Loading ```factor file``` ##
+## Loading ```factor file``` ##
 
 The first thing to do is to setup the available factors. The ```factor file``` is a text file, where each field is separated by tabs. A header is necesary on each column. The headers are the following:
 
@@ -14,7 +14,7 @@ The first thing to do is to setup the available factors. The ```factor file``` i
 
 
 
-###```factor file``` example:###
+### ```factor file``` example:###
 
 
 ```
