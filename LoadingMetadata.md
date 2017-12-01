@@ -14,7 +14,7 @@ The first thing to do is to setup the available factors. The ```factor file``` i
 
 
 
-### ```factor file``` example:###
+### ```factor file``` example: ###
 
 
 ```
