@@ -43,7 +43,9 @@ Give the path to **Triticum_aestivum.IWGSC2.26.cdna.all.fa** where you have down
 `rake db:migrate`<br><br>
 
 
-10. Run the following rake task to load the factors from the file **FactorOrder.tsv** using `rake load_data:factor[{path to FactorOrder.tsv}]`
+10. Run the following rake task to load the factors from the file **FactorOrder.tsv** using `rake load_data:factor[{path to FactorOrder.tsv}]`<br><br>
+
+
 11. Run the following rake task to load the metadata from the file default_metadata.txt using rake load_data:metadata[{path to default_metadata.txt}].
 12. Run the following rake task to load the gene sets from the file Triticum_aestivum.IWGSC2.26.cdna.all.fa using rake load_data:ensembl_genes[IWGSC2.26,{path to Triticum_aestivum.IWGSC2.26.cdna.all.fa}]
 13. Run the following rake task to load the homology data from the file compara_homolgy.txt using rake load_data:homology_pairs[IWGSC2.26,{path to compara_homolgy.txt}].
