@@ -28,12 +28,14 @@
 
 
 7. **Config/Database.yml**: change the following<br> 
-**`database: expvip`** <br>
-**`username: expvipUSR`** <br>
-**`password: expvipPWD`**<br><br>
+`database: expvip` <br>
+`username: expvipUSR` <br>
+`password: expvipPWD`<br><br>
 
 
-8. Run **sequenceserver** to download the **NCBI Blast+** and to create the database using the file **Triticum_aestivum.IWGSC2.26.cdna.all.fa**.<br><br>
+8. Run sequence server to download the **NCBI Blast+** and to create the database using the file **Triticum_aestivum.IWGSC2.26.cdna.all.fa**.<br>
+`sequenceserver` install NCBI Blast+ binaries if not installed.<br>
+Give the path to **Triticum_aestivum.IWGSC2.26.cdna.all.fa** where you have downloaded it to your machine.
 
 
 9. Run the following rake tasks to create the database and tables.<br>
