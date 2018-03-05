@@ -18,7 +18,7 @@
 `git clone {SSH URL}`<br><br>
 
 
-4. **Package.json**: Remove the third digit for the version from the version of the dependency "**bio-vis-expression-bar**".<br>
+4. **Package.json**: Remove the third digit from the version of the dependency "**bio-vis-expression-bar**".<br>
 `"bio-vis-expression-bar": "^0.7"`<br><br>
 
 5. Run `npm install` using the terminal to install the JavaScript dependencies.<br><br>
