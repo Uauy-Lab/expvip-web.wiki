@@ -46,11 +46,22 @@ Give the path to **Triticum_aestivum.IWGSC2.26.cdna.all.fa** where you have down
 10. Run the following rake task to load the factors from the file **FactorOrder.tsv** using `rake load_data:factor[{path to FactorOrder.tsv}]`<br><br>
 
 
-11. Run the following rake task to load the metadata from the file default_metadata.txt using rake load_data:metadata[{path to default_metadata.txt}].
-12. Run the following rake task to load the gene sets from the file Triticum_aestivum.IWGSC2.26.cdna.all.fa using rake load_data:ensembl_genes[IWGSC2.26,{path to Triticum_aestivum.IWGSC2.26.cdna.all.fa}]
-13. Run the following rake task to load the homology data from the file compara_homolgy.txt using rake load_data:homology_pairs[IWGSC2.26,{path to compara_homolgy.txt}].
-14. Start MongoDB service in order to populate the table with data using sudo service mongod start.
-15. Run the following rake task to load the data into MongoDB from the file final_output_tmp.txt using rake load_data:values_mongo[First Run,IWGSC2.26,tmp,final_output_tmp.txt ].
+11. Run the following rake task to load the metadata from the file **default_metadata.txt** using `rake load_data:metadata[{path to default_metadata.txt}]`<br><br>
+
+
+12. Run the following rake task to load the gene sets from the file **Triticum_aestivum.IWGSC2.26.cdna.all.fa** using `rake load_data:ensembl_genes[IWGSC2.26,{path to Triticum_aestivum.IWGSC2.26.cdna.all.fa}]`<br><br>
+
+
+13. Run the following rake task to load the homology data from the file **compara_homolgy.txt** using `rake load_data:homology_pairs[IWGSC2.26,{path to compara_homolgy.txt}]`.<br><br>
+
+
+14. Start **MongoDB** service in order to populate the table with data.<br> 
+`sudo service mongod start`<br><br>
+
+
+15. Run the following rake task to load the data into MongoDB from the file final_output_tmp.txt using rake load_data:values_mongo[First Run,IWGSC2.26,tmp,final_output_tmp.txt ].<br><br>
+
+
 16. Run the following rake task to load the data into MongoDB from the file final_output_counts.txt using rake load_data:values_mongo[First Run,IWGSC2.26,counts,final_output_counts.txt ].
 17. Now run npm start make sure node is in the PATH it maybe misnamed, so create a symbolic link using ln -s /usr/bin/nodejs /usr/bin/node.
 
