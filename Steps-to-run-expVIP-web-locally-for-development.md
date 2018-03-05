@@ -59,9 +59,11 @@ Give the path to **Triticum_aestivum.IWGSC2.26.cdna.all.fa** where you have down
 `sudo service mongod start`<br><br>
 
 
-15. Run the following rake task to load the data into MongoDB from the file final_output_tmp.txt using rake load_data:values_mongo[First Run,IWGSC2.26,tmp,final_output_tmp.txt ].<br><br>
+15. Run the following rake task to load the data into **MongoDB** from the file **final_output_tmp.txt**<br> using `rake load_data:values_mongo[First Run,IWGSC2.26,tmp,final_output_tmp.txt ]`.<br><br>
 
 
-16. Run the following rake task to load the data into MongoDB from the file final_output_counts.txt using rake load_data:values_mongo[First Run,IWGSC2.26,counts,final_output_counts.txt ].
-17. Now run npm start make sure node is in the PATH it maybe misnamed, so create a symbolic link using ln -s /usr/bin/nodejs /usr/bin/node.
+16. Run the following rake task to load the data into **MongoDB** from the file **final_output_counts.txt**<br> `rake load_data:values_mongo[First Run,IWGSC2.26,counts,final_output_counts.txt ]`.<br><br>
+
+
+17. Now run `npm start` make sure node is in the **PATH** it maybe misnamed, so create a symbolic link using `ln -s /usr/bin/nodejs /usr/bin/node`.
 
