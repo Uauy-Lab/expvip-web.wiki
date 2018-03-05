@@ -1,9 +1,9 @@
 
-1. Run your machine on a **Linux-Distro** Operating System.<br> 
+## 1. Run your machine on a **Linux-Distro** Operating System.<br> 
 **_The project doesn’t run on windows OS_**.<br><br>
 
 
-2. Make sure you have installed<br> 
+## 2. Make sure you have installed<br> 
 `Git`<br> 
 `Ruby 2.2 or newer`<br> 
 `Ruby on Rails 4.2.1 or newer`<br> 
@@ -14,11 +14,11 @@
 `Kallisto 0.42.3 or newer(optional)` Get it from [Here](http://pachterlab.github.io/kallisto/)<br><br>
 
 
-3. **Clone** the project using **Git** to the default repository.<br>
+## 3. **Clone** the project using **Git** to the default repository.<br>
 `git clone {SSH URL}`<br><br>
 
 
-4. **Package.json**: Remove the third digit from the version of the dependency "**bio-vis-expression-bar**".<br>
+## 4. **Package.json**: Remove the third digit from the version of the dependency "**bio-vis-expression-bar**".<br>
 `"bio-vis-expression-bar": "^0.7"`<br><br>
 
 5. Run `npm install` using the terminal to install the JavaScript dependencies.<br><br>
