@@ -15,9 +15,12 @@
 
 
 3. **Clone** the project using **Git** to the default repository.<br>
-`git clone {SSH URL}`
+`git clone {SSH URL}`<br><br>
 
-4. **Package.json**: Remove the third digit for the version from the version of the dependency "**bio-vis-expression-bar**".
+
+4. **Package.json**: Remove the third digit for the version from the version of the dependency "**bio-vis-expression-bar**".<br>
+`"bio-vis-expression-bar": "^0.7"`<br><br>
+
 5. Run `npm install` using the terminal to install the JavaScript dependencies.
 6. Run `bundle install` using the terminal to install the gem dependencies.
 7. **Config/Database.yml**: change the following **database: expvip** **username: expvipUSR** **password: expvipPWD**
