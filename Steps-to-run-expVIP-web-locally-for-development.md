@@ -1,5 +1,5 @@
 
-1. Run your machine on a **Linux-Distro** Operating System. 
+1. Run your machine on a **Linux-Distro** Operating System.<br/> 
 **_The project doesn’t run on windows OS_**.
 2. Make sure you have installed **Git, Ruby, Ruby on Rails framework, Nodejs, NPM, MySQL (also its development files - libmysqlclient-dev), MongoDB, Kallisto (optional)**.
 3. **Clone** the project using **Git** to the default repository.
