@@ -9,7 +9,7 @@
 `NPM 3.8.6 or newer`<br> 
 `MySQL 5.5 or newer(also its development files - libmysqlclient-dev)`<br> 
 `MongoDB 3.4 or newer`<br> 
-`Kallisto 0.42.3 or newer(optional) | Get it from [Here](http://pachterlab.github.io/kallisto/)`
+`Kallisto 0.42.3 or newer(optional)` Get it from [Here](http://pachterlab.github.io/kallisto/)
 3. **Clone** the project using **Git** to the default repository.
 4. **Package.json**: Remove the third digit for the version from the version of the dependency "**bio-vis-expression-bar**".
 5. Run `npm install` using the terminal to install the JavaScript dependencies.
