@@ -1,7 +1,8 @@
 
 1. Run your machine on a **Linux-Distro** Operating System.<br> 
 **_The project doesn’t run on windows OS_**.
-2. Make sure you have installed<br> `Git<br> Ruby<br> Ruby on Rails framework<br> Nodejs<br> NPM<br> MySQL (also its development files - libmysqlclient-dev)<br> MongoDB<br> Kallisto (optional)`
+2. Make sure you have installed<br> `Git
+ Ruby<br> Ruby on Rails framework<br> Nodejs<br> NPM<br> MySQL (also its development files - libmysqlclient-dev)<br> MongoDB<br> Kallisto (optional)`
 3. **Clone** the project using **Git** to the default repository.
 4. **Package.json**: Remove the third digit for the version from the version of the dependency "**bio-vis-expression-bar**".
 5. Run `npm install` using the terminal to install the JavaScript dependencies.
