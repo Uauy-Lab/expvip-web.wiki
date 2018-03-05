@@ -1,6 +1,8 @@
 
 1. Run your machine on a **Linux-Distro** Operating System.<br> 
 **_The project doesn’t run on windows OS_**.<br><br>
+
+
 2. Make sure you have installed<br> 
 `Git`<br> 
 `Ruby 2.2 or newer`<br> 
@@ -10,7 +12,11 @@
 `MySQL 5.5 or newer(also its development files - libmysqlclient-dev)`<br> 
 `MongoDB 3.4 or newer`<br> 
 `Kallisto 0.42.3 or newer(optional)` Get it from [Here](http://pachterlab.github.io/kallisto/)<br><br>
+
+
 3. **Clone** the project using **Git** to the default repository.
+`git clone {SSH URL}`
+
 4. **Package.json**: Remove the third digit for the version from the version of the dependency "**bio-vis-expression-bar**".
 5. Run `npm install` using the terminal to install the JavaScript dependencies.
 6. Run `bundle install` using the terminal to install the gem dependencies.
