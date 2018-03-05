@@ -1,6 +1,6 @@
 Steps to run expVIP-web locally
 
-    1. Run your machine on a Linux-Distro Operating System *****(the project doesn’t run on windows OS).
+    1. Run your machine on a Linux-Distro Operating System (the project doesn’t run on windows OS).
     2. Make sure you have installed Git, Ruby, Ruby on Rails framework, Nodejs, NPM, MySQL (also its development files - libmysqlclient-dev), MongoDB, Kallisto (optional).
     3. Clone the project using Git to the default repository.
     4. Package.json: Remove the ending .0 from the version of the dependency "bio-vis-expression-bar".
