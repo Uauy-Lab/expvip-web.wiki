@@ -14,7 +14,7 @@
 `Kallisto 0.42.3 or newer(optional)` Get it from [Here](http://pachterlab.github.io/kallisto/)<br><br>
 
 
-3. **Clone** the project using **Git** to the default repository.
+3. **Clone** the project using **Git** to the default repository.<br>
 `git clone {SSH URL}`
 
 4. **Package.json**: Remove the third digit for the version from the version of the dependency "**bio-vis-expression-bar**".
