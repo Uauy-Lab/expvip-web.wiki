@@ -1,11 +1,11 @@
 # All Current Tasks
+
 * Fix the scaling of the charts
     * Fix the scaling of the bar char
     * Fix the scaling of the heatmap
 * Fix the download links
 * Add some styling to some parts
 * Add a login page
-* Default studies ```rake 'load_data:default_studies[filename.txt]'```
 * Add the Ternary plot
 <br>
 
