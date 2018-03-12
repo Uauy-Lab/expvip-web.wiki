@@ -6,6 +6,7 @@
 3. Add some styling to some parts
 4. Add a login page
 5. Default studies ```rake 'load_data:default_studies[filename.txt]'```
+6. Add the Ternary plot
 
 ## Currently working on
 
