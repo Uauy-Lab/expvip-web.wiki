@@ -11,7 +11,7 @@
 
 ## Currently Working On
 
-* Remove the hard-coded selection of studies to test the rake task (load_data:default_studies)
+* Remove the hard-coded selection of studies then link them with the default tasks chosen from the rake task (load_data:default_studies)
 <br>
 
 ## Finished Tasks
