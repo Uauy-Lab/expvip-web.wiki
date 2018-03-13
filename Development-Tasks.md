@@ -1,5 +1,6 @@
 # All Current Tasks
 
+* Make the default studies to be selected for when using blast first
 * Fix the scaling of the charts
     * Fix the scaling of the bar char
     * Fix the scaling of the heatmap
@@ -11,7 +12,7 @@
 
 ## Currently Working On
 
-* Make the default studies to be selected for when using blast first
+* Store the selected studies in the session
 <br>
 
 ## Finished Tasks
