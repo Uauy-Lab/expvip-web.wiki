@@ -18,11 +18,13 @@
 
 ## Currently Working On
 
-* Store the selected studies in the session
+* Create the session storage when the user enter the site with default values in it.
 
 <br>
 
 ## Finished Tasks
+
+* Store the selected studies in the session
 * Remove the hard-coded selection of studies then link them with the default tasks chosen from the rake task (load_data:default_studies)
 * Default studies ```rake 'load_data:default_studies[filename.txt]'```
 * Added expression link to the blast results 
