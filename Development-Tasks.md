@@ -1,6 +1,12 @@
 # All Current Tasks
 
-* Make the default studies to be selected for when using blast first
+* Share button for plots 
+    * Send by post to the server all the session storage. 
+    * Make new table that contains the json object (as blob, search by hash of the blob) and the gene name and species. If the hash is already in the table, don't insert it
+    * return an url with the "gene" and as only parameter the hashed session storage
+    * when the URL is used, have a flag in the load page to remove all the session storage and load the session storage. 
+        1. Have a url that returns only the json to send it. 
+        1. Write the json in the file itself and load it.  
 * Fix the scaling of the charts
     * Fix the scaling of the bar char
     * Fix the scaling of the heatmap
@@ -13,6 +19,7 @@
 ## Currently Working On
 
 * Store the selected studies in the session
+
 <br>
 
 ## Finished Tasks
