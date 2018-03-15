@@ -1,12 +1,4 @@
-# All Current Tasks
-
-* Share button for plots 
-    * Send by post to the server all the session storage. 
-    * Make new table that contains the json object (as blob, search by hash of the blob) and the gene name and species. If the hash is already in the table, don't insert it
-    * return an url with the "gene" and as only parameter the hashed session storage
-    * when the URL is used, have a flag in the load page to remove all the session storage and load the session storage. 
-        1. Have a url that returns only the json to send it. 
-        1. Write the json in the file itself and load it.  
+# All Current Tasks  
 * Fix the scaling of the charts
     * Fix the scaling of the bar char
     * Fix the scaling of the heatmap
@@ -17,13 +9,17 @@
 <br>
 
 ## Currently Working On
-
-* Create the session storage when the user enter the site with default values in it.
-
+* Share button for plots 
+    * Send by post to the server all the session storage. 
+    * Make new table that contains the json object (as blob, search by hash of the blob) and the gene name and species. If the hash is already in the table, don't insert it
+    * return an url with the "gene" and as only parameter the hashed session storage
+    * when the URL is used, have a flag in the load page to remove all the session storage and load the session storage. 
+        1. Have a url that returns only the json to send it. 
+        1. Write the json in the file itself and load it.
 <br>
 
 ## Finished Tasks
-
+* Create the session storage when the user enter the site with default values in it.
 * Store the selected studies in the session
 * Remove the hard-coded selection of studies then link them with the default tasks chosen from the rake task (load_data:default_studies)
 * Default studies ```rake 'load_data:default_studies[filename.txt]'```
