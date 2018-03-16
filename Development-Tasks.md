@@ -3,7 +3,6 @@
     * Fix the scaling of the bar char
     * Fix the scaling of the heatmap
 * Fix the download links
-* Add some styling to some parts
 * Add a login page
 * Add the Ternary plot
 <br>
@@ -19,6 +18,7 @@
 <br>
 
 ## Finished Tasks
+* Add some styling to some parts
 * Create the session storage when the user enter the site with default values in it.
 * Store the selected studies in the session
 * Remove the hard-coded selection of studies then link them with the default tasks chosen from the rake task (load_data:default_studies)
