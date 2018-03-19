@@ -8,7 +8,6 @@
 <br>
 
 ## Currently Working On
-* Get the other session storage data and make them when the user enters
 * Share button for plots 
     * Send by post to the server all the session storage. 
     * Make new table that contains the json object (as blob, search by hash of the blob) and the gene name and species. If the hash is already in the table, don't insert it
@@ -19,6 +18,7 @@
 <br>
 
 ## Finished Tasks
+* Get the other session storage data and make them when the user enters
 * Add some styling to some parts
 * Create the session storage when the user enter the site with default values in it.
 * Store the selected studies in the session
