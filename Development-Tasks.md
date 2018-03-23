@@ -1,13 +1,16 @@
 # All Current Tasks  
-* Fix the scaling of the charts
-    * Fix the scaling of the bar char
-    * Fix the scaling of the heatmap
 * Fix the download links
 * Add a login page
 * Add the Ternary plot
 <br>
 
 ## Currently Working On
+* Fix the scaling of the charts
+    * Fix the scaling of the bar char
+    * Fix the scaling of the heatmap
+<br>
+
+## Finished Tasks
 * Share button for plots 
     * Send by post to the server all the session storage. 
     * Make new table that contains the json object (as blob, search by hash of the blob) and the gene name and species. If the hash is already in the table, don't insert it
@@ -15,9 +18,6 @@
     * when the URL is used, have a flag in the load page to remove all the session storage and load the session storage. 
         1. Have a url that returns only the json to send it. 
         1. Write the json in the file itself and load it.
-<br>
-
-## Finished Tasks
 * Get the other session storage data and make them when the user enters
 * Add some styling to some parts
 * Create the session storage when the user enter the site with default values in it.
