@@ -5,12 +5,13 @@
 <br>
 
 ## Currently Working On
-* Fix the scaling of the charts
-    * Fix the scaling of the bar char
-    * Fix the scaling of the heatmap
+* Fixing the positioning of the + and - icons for the charts
 <br>
 
 ## Finished Tasks
+* Fix the scaling of the charts
+    * Fix the scaling of the bar char
+    * Fix the scaling of the heatmap
 * Share button for plots 
     * Send by post to the server all the session storage. 
     * Make new table that contains the json object (as blob, search by hash of the blob) and the gene name and species. If the hash is already in the table, don't insert it
