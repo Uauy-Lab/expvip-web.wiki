@@ -5,10 +5,11 @@
 <br>
 
 ## Currently Working On
-* Fix the scaling of the heatmap
+* Setup server for testing
 <br>
 
 ## Finished Tasks
+* Fix the scaling of the heatmap
 * Fixing the positioning of the + and - icons for the charts
 * Fix the scaling of the charts
     * Fix the scaling of the bar char
