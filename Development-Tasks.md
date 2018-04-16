@@ -1,14 +1,14 @@
 # All Current Tasks  
 * Fix the download links
 * Add a login page
-* Add the Ternary plot
 <br>
 
 ## Currently Working On
-* Setup server for testing
+* Add the Ternary plot
 <br>
 
 ## Finished Tasks
+* Setup server for testing
 * Fix the scaling of the heatmap
 * Fixing the positioning of the + and - icons for the charts
 * Fix the scaling of the charts
