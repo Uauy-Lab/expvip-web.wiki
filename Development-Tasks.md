@@ -8,6 +8,8 @@
 <br>
 
 ## Finished Tasks
+* Set up the production server with the latest code on the Virtual Machine to be prepared for the release
+* Set up the production server on the local machine 
 * Setup server for testing
 * Fix the scaling of the heatmap
 * Fixing the positioning of the + and - icons for the charts
