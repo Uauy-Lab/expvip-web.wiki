@@ -1,5 +1,5 @@
-1. Run your machine on a **Linux-Distro** Operating System.<br> 
-**_The project doesn’t run on windows OS_**.<br><br>
+1. Run your machine on a **Unix-Like** Operating System.<br> 
+**_The project doesn’t run on Windows OS_**.<br><br>
 
 
 2. Make sure you have installed<br> 
