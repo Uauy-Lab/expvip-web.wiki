@@ -59,4 +59,6 @@ Give the path to the **.fasta** file (e.g. _Triticum_aestivum.IWGSC2.26.cdna.all
 
 15. Run the following rake task to load the value data into **MongoDB** from the file containing the value data (_final_output_tmp.txt_)<br> using `rake load_data:values_mongo[First Run,{gene-set-name},{tmp/counts},}{path-to-the-file-containing-tmp-or-counts-value-data}]`.<br><br>
 
-17. Now run `npm/yarn start`.
+16. Now run `npm/yarn start`.
+
+*Note*: If any step was wrong or missed or needed to be modified please update this document so it would be more comprehensive.
