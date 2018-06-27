@@ -4,7 +4,7 @@
 <br>
 
 ## Currently Working On
-* ?
+* Prepare for release
 <br>
 
 ## Finished Tasks
