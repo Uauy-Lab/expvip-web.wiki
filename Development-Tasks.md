@@ -4,10 +4,11 @@
 <br>
 
 ## Currently Working On
-* Add the Ternary plot
+* ?
 <br>
 
 ## Finished Tasks
+* Add the Ternary plot
 * Set up the production server with the latest code on the Virtual Machine to be prepared for the release
 * Set up the production server on the local machine 
 * Setup server for testing
