@@ -1,5 +1,3 @@
-# README #
-
 ## Requirements
 
 ### Environment
